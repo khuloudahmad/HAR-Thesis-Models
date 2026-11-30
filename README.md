@@ -1,13 +1,13 @@
-# Human Action Recognition – Graph Neural Networks (ST-GCN, AGCN, CTR-GCN)
+# Human Action Recognition – Graph Neural Networks (Shift-GCN, AGCN, CTR-GCN)
 
 ## Master’s Thesis Code Repository — Khuloud Halimeh
 
 This repository includes the implementation, experimental procedures, and evaluation code for **my master's thesis on skeleton-based Human Action Recognition (HAR) utilizing Graph Convolutional Networks (GCNs) and Spatio-Temporal Deep Learning**.
 
-The project involves training and evaluating models such as **ST-GCN, AGCN, CTR-GCN**, and enhanced GCN variants for the purpose of classifying human activities based on skeleton sequences.
+The project involves training and evaluating models such as **Shift-GCN, AGCN, CTR-GCN**, and enhanced GCN variants for the purpose of classifying human activities based on skeleton sequences.
 ## Implemented Models
 
-* Spatio-Temporal Graph Convolutional Network (ST-GCN)
+* Shift Graph Convolutional Network (Shift-GCN)
 * AGCN - Adaptive Graph Convolutional Network
 * CTR-GCN — Channel-specific Topology Refinement Graph Convolutional Network
 * Enhancements to Shift-GCN
@@ -35,7 +35,7 @@ My thesis assesses and enhances graph-based models for human action recognition 
 The aims include the following:
 
 * Constructing resilient Human Activity Recognition models via Graph Convolutional Network topologies
-* Evaluating ST-GCN, AGCN, CTR-GCN, and their enhanced variations
+* Evaluating Shift-GCN, AGCN, CTR-GCN, and their enhanced variations
 * Enhancing GPU training (batch size, RAM, Automatic Mixed Precision)
 * Evaluating precision, confusion matrices, and model efficacy
 * Establishing a replicable codebase for subsequent enhancements
